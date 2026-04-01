@@ -21,8 +21,8 @@ Foil offers optional auto-renewable subscription plans ("Foil Premium") that pro
 
 ### 3.2 Subscription Plans
 
-- **Monthly Plan**: $2.99 USD per month
-- **Annual Plan**: $19.99 USD per year
+- **Monthly Plan**: $3.99 USD per month
+- **Annual Plan**: $34.99 USD per year
 
 ### 3.3 Free Trial
 
